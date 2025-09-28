@@ -2,7 +2,7 @@
 This will be a webpage built with CSS flexbox layout.
 
 Images credits:
-https://commons.wikimedia.org/wiki/File:Airplane_silhouette_S.png
+https://iconscout.com/free-illustration/free-flight-illustration_1737293
 
 https://www.explorers.org/calendar-of-events/the-brave-new-world-of-travel/
 
