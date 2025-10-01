@@ -113,3 +113,22 @@ body {
   height: 200px;
   object-fit: cover;
 }
+
+.quote {
+  background-color: #E5E7EB;
+  width: 100%;
+  padding: 100px 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.quote p:last-child {
+  font-weight: 600;
+  font-size: 1.1em;
+  align-self: flex-end;
+}
+
+
