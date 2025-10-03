@@ -117,7 +117,7 @@ body {
 .quote {
   background-color: #E5E7EB;
   width: 100%;
-  padding: 100px 300px;
+  padding: 100px 250px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -125,10 +125,39 @@ body {
   margin-bottom: 30px;
 }
 
+.quote > p {
+  font-size: 36px;
+  font-weight: 300;
+  color: #1F2937;
+}
+
 .quote p:last-child {
   font-weight: 600;
   font-size: 1.1em;
   align-self: flex-end;
+}
+
+.sign-up-box {
+  background-color: #3882F6;
+  color: #F9FAF8;
+  padding: 30px 70px;
+  border-radius: 5px;
+  display: flex;
+}
+
+.sign-up-box > d > p {
+  font-weight: 700;
+}
+
+
+.footer {
+  background-color: #1F2937;
+  color: #F9FAF8;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
 }
 
 
