@@ -70,7 +70,7 @@ body {
   flex-grow: 0;
   background-color: #3882F6;
   color: #F9FAF8;
-  border-radius: 15%;
+  border-radius: 10px;
   padding: 5px 10px;
 }
 
@@ -122,7 +122,7 @@ body {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  margin-bottom: 30px;
+  margin-bottom: 60px;
 }
 
 .quote > p {
@@ -140,13 +140,26 @@ body {
 .sign-up-box {
   background-color: #3882F6;
   color: #F9FAF8;
-  padding: 30px 70px;
+  padding: 40px 100px;
   border-radius: 5px;
   display: flex;
+  margin-bottom: 60px;
+  align-items: center;
+  gap: 50px;
 }
 
 .sign-up-box > d > p {
   font-weight: 700;
+}
+
+.sign-up-box button {
+  background-color: #3882F6;
+  color: #F9FAF8;
+  border: #F9FaF8 1px solid;
+  padding: 5px 30px;
+  border-radius: 5px;
+  font-weight: 900;
+  font-size: 0.9em;
 }
 
 
